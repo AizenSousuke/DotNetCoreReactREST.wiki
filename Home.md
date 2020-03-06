@@ -1,3 +1,3 @@
 Welcome to the DotNetCoreReactREST wiki!
 
-* API
+* [API Documentation](https://github.com/AizenSousuke/DotNetCoreReactREST/wiki/API-Documentation)
