@@ -1,1 +1,1 @@
-* API
+* [API](https://github.com/AizenSousuke/DotNetCoreReactREST/wiki/API-Documentation)
