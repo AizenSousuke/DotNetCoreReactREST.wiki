@@ -2,7 +2,7 @@ You can either use the link:
 
 [Online (Frontend Only)](https://blog-zeta-smoky.now.sh/)
 
-or run it yourself locally using the following instructions:
+or run it yourself locally (with Backend) using the following instructions:
 * Make sure Visual Studio 2019 is running and you have node installed
 * In its terminal, run the following commands:
 ```
