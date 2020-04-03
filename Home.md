@@ -7,10 +7,15 @@
 ## Our Aim:
 
 * Blog with User Authentication
+  * Signup \ Login \ Logout
 * React Frontend
-* ASP Dot Net Core + Restful Web API Backend
+  * Hosted on Netlify by TNorthen
+* ASP Dot Net Core + Restful Web API Backend 
+  * Hosted on Heroku via docker containers
 
+## To do:
 
+* [https://github.com/AizenSousuke/DotNetCoreReactREST/projects/](https://github.com/AizenSousuke/DotNetCoreReactREST/projects/)
 
 ## Links:
 
