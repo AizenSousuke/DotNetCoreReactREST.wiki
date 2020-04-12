@@ -3,6 +3,7 @@
 ## Status
 ![Node.js React Frontend](https://github.com/AizenSousuke/DotNetCoreReactREST/workflows/Node.js%20CI/badge.svg)
 ![.NET Core WEB API Backend](https://github.com/AizenSousuke/DotNetCoreReactREST/workflows/.NET%20Core/badge.svg)
+[![Netlify Status](https://api.netlify.com/api/v1/badges/2623e9a9-8ad3-4a1b-b0b3-5ea1d98f09e0/deploy-status)](https://app.netlify.com/sites/dotnetrestapi/deploys)
 
 ## Our Aim:
 
