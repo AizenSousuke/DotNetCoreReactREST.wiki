@@ -23,4 +23,4 @@
 * [API Documentation](https://github.com/AizenSousuke/DotNetCoreReactREST/wiki/API-Documentation)
 * [Running the App](https://github.com/AizenSousuke/DotNetCoreReactREST/wiki/Running-The-App)
 * [Preview Frontend](https://blog-zeta-smoky.now.sh/)
-* [Preview on Netlify](dotnetrestapi.netlify.com)
+* [Preview on Netlify](https://dotnetrestapi.netlify.com)
